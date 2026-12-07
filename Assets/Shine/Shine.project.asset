@@ -15,7 +15,8 @@ MonoBehaviour:
   chapterDataList:
   - chapterName: Boot
     scenarioDir: {fileID: 102900000, guid: 2b51d2a004ff3b648b3040842eccb5b7, type: 3}
-    excelList: []
+    excelList:
+    - {fileID: 102900000, guid: 5e2f496f967867d46977402be7be3b91, type: 3}
   scenarios: {fileID: 11400000, guid: 49a3cfc95eb5749449c0e061cd94fe74, type: 2}
   enableCommentOutOnImport: 1
   scenarioFileReaderSettings:
